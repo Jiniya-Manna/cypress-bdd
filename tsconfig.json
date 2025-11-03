@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "target": "esnext",
+    "lib": ["es5", "dom"],
+    "types": ["cypress", "node"],
+    "moduleResolution": "bundler",
+    "esModuleInterop": true
+  },
+  "include": ["**/*.ts"]
+}
